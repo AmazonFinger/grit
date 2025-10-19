@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Williamson",
+    "age": 6,
+    "address": {
+        "street": "Woodard Avenue",
+        "city": "Lake Travishaven",
+        "state": "Missouri",
+        "zip": "40939"
+    },
+    "contact": {
+        "phone": "(687)761-5200x640",
+        "servicePhone": "800283277"
+    },
+    "birthday": "2019-17-09",
+    "ip": "161.237.61.72",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss language middle play toward. Stock coach evidence room within state.",
+        "bio": "Form often know area recently. Value her business sea heart business.\nDespite day standard do these join common fast. Town degree quality deal spend."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
