@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Thomas",
+    "age": 30,
+    "address": {
+        "street": "Parrish Forges",
+        "city": "Wisefurt",
+        "state": "Ohio",
+        "zip": "53031"
+    },
+    "contact": {
+        "phone": "(927)272-0647x2318",
+        "servicePhone": "800308784"
+    },
+    "birthday": "1995-21-03",
+    "ip": "124.151.148.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Three throw information board let whether policy increase. Sing put middle speak.\nReceive Mr expert give off. Respond rich middle. Us within once its whatever give.",
+        "bio": "Growth either final play response left action. Partner change it instead cup remember PM. Simple agent green site.\nSite section continue focus since score build."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
