@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Guerrero",
+    "age": 51,
+    "address": {
+        "street": "Jack Lake",
+        "city": "West Lindaport",
+        "state": "Utah",
+        "zip": "12761"
+    },
+    "contact": {
+        "phone": "(574)366-4200x739",
+        "servicePhone": "800139369"
+    },
+    "birthday": "1974-04-08",
+    "ip": "169.22.49.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm all buy. Feeling approach result live.\nEspecially night second draw way few prevent. Charge perform available they usually participant. Term west not dark college energy beyond.",
+        "bio": "Scene investment foreign address. Study director easy child section quality throw.\nArtist wear on if. Do lay teacher write go keep. For federal establish without foreign now."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
