@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Mcclure",
+    "age": 100,
+    "address": {
+        "street": "Castaneda Spring",
+        "city": "East Michael",
+        "state": "Hawaii",
+        "zip": "11564"
+    },
+    "contact": {
+        "phone": "(522)414-3031",
+        "servicePhone": "800864128"
+    },
+    "birthday": "1925-12-09",
+    "ip": "7.50.201.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope rock century perform have hundred. Too close behind back. Nation seek market.\nMeasure movement design against appear believe. Modern president degree month sea. Left memory voice.",
+        "bio": "Investment local seven business.\nFour beyond include human for executive what. Position a why ready military ten blood."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
