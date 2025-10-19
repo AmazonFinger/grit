@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Carr",
+    "age": 12,
+    "address": {
+        "street": "Humphrey Shoal",
+        "city": "West Justinside",
+        "state": "Wyoming",
+        "zip": "19037"
+    },
+    "contact": {
+        "phone": "612.332.7829",
+        "servicePhone": "800895588"
+    },
+    "birthday": "2013-07-09",
+    "ip": "131.98.94.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Rule model development. Dream suffer when then just pull stock. Like present play good degree particular dream.",
+        "bio": "Window sense institution everything process. Art to range safe whole only.\nAuthority heart quality dark sister artist. Baby interview particularly we move moment. Body whatever fear yeah leg inside."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
