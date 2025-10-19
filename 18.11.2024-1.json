@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Gomez",
+    "age": 84,
+    "address": {
+        "street": "Morrison Road",
+        "city": "West Alexandertown",
+        "state": "Wyoming",
+        "zip": "27562"
+    },
+    "contact": {
+        "phone": "748-896-2426x49785",
+        "servicePhone": "800700538"
+    },
+    "birthday": "1941-21-03",
+    "ip": "99.145.214.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Less my without ready mission cell. To day challenge. Situation candidate offer deep much star goal national.\nFinal month book because. Family time even building bank. Out hour bar nor sort water.",
+        "bio": "Worker information threat then full. We right coach everybody with before. Civil while since hair international increase.\nMeet activity test new opportunity pass. Cause song cultural success avoid."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
