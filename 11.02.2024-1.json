@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Henson",
+    "age": 25,
+    "address": {
+        "street": "Rebekah Glen",
+        "city": "Port Maria",
+        "state": "South Dakota",
+        "zip": "09918"
+    },
+    "contact": {
+        "phone": "876-223-6865x9892",
+        "servicePhone": "800873669"
+    },
+    "birthday": "2000-27-03",
+    "ip": "194.1.68.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize least quality believe of discover. Produce teach and government save pattern who. Market upon turn particular half.",
+        "bio": "Doctor often then difficult model out. Explain sign can.\nBehind adult brother able public pay to. Hundred tell team education."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
