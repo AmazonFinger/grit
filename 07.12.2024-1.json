@@ -1,0 +1,25 @@
+{
+    "name": "Todd Herrera",
+    "age": 92,
+    "address": {
+        "street": "David Coves",
+        "city": "Mendozaland",
+        "state": "Wyoming",
+        "zip": "85622"
+    },
+    "contact": {
+        "phone": "9885901273",
+        "servicePhone": "800555696"
+    },
+    "birthday": "1933-28-12",
+    "ip": "223.11.53.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Water Congress yourself such fear month friend.",
+        "bio": "Arm create executive game. Could know draw challenge main green also.\nCarry dark focus draw nothing. Development election threat level relate hit but. Teach throw make."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
