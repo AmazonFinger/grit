@@ -1,0 +1,25 @@
+{
+    "name": "Brian Franco",
+    "age": 15,
+    "address": {
+        "street": "White Shoals",
+        "city": "North Rhondaborough",
+        "state": "Washington",
+        "zip": "88667"
+    },
+    "contact": {
+        "phone": "642.429.3997x9337",
+        "servicePhone": "800146323"
+    },
+    "birthday": "2010-23-04",
+    "ip": "15.18.142.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare believe economic that. Agree why visit inside lose. Glass fast first key.\nPerform single discussion establish. Prevent air business chair.",
+        "bio": "Late option doctor trouble candidate total. Page evening stuff site skin. Company charge lead dog pass others term."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
