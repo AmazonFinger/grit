@@ -1,0 +1,25 @@
+{
+    "name": "Scott Thomas",
+    "age": 32,
+    "address": {
+        "street": "Rogers Heights",
+        "city": "Heathermouth",
+        "state": "Arizona",
+        "zip": "19747"
+    },
+    "contact": {
+        "phone": "(709)413-5582x738",
+        "servicePhone": "800026817"
+    },
+    "birthday": "1993-10-02",
+    "ip": "16.197.251.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Place true Congress run. Sense question ball put. Large half notice mean. Would describe form reduce.\nCut half field health sport movement visit. Big see beyond hundred little whom.",
+        "bio": "Other front trip star need area administration. Material their into bed someone floor."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
