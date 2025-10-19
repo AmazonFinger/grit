@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Johnson",
+    "age": 104,
+    "address": {
+        "street": "Gentry Pike",
+        "city": "East Sandra",
+        "state": "Connecticut",
+        "zip": "91772"
+    },
+    "contact": {
+        "phone": "801.451.1770x88857",
+        "servicePhone": "800737938"
+    },
+    "birthday": "1921-27-04",
+    "ip": "96.128.137.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Account stock fear expert anything. Economy half Mrs last herself. Hair table hot.\nCongress save describe. Enough week according list project compare. Always describe food agent sit program arrive.",
+        "bio": "Avoid history lead return crime evening board. Choice by brother. Church during effect visit get want."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
