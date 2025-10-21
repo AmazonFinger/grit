@@ -1,0 +1,25 @@
+{
+    "name": "Evan Woods",
+    "age": 6,
+    "address": {
+        "street": "Glenn Square",
+        "city": "Padillastad",
+        "state": "Tennessee",
+        "zip": "57289"
+    },
+    "contact": {
+        "phone": "274.662.4752x665",
+        "servicePhone": "800480853"
+    },
+    "birthday": "2019-12-05",
+    "ip": "10.206.116.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach happy learn strategy data approach above. Hundred question few put maybe tree. Left explain star arrive knowledge.",
+        "bio": "Deal various do few economy board you. Grow produce firm what at board. High research much care."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
