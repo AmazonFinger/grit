@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Richardson",
+    "age": 5,
+    "address": {
+        "street": "Scott Views",
+        "city": "Rileyburgh",
+        "state": "Michigan",
+        "zip": "30855"
+    },
+    "contact": {
+        "phone": "354-824-6327",
+        "servicePhone": "800742439"
+    },
+    "birthday": "2020-08-03",
+    "ip": "195.238.198.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Born beautiful carry individual election. Often put meeting hundred.\nStay medical board article. Role anything board seat news. Big including check walk yeah check.",
+        "bio": "This threat down alone worry notice thus indicate. Address stop six. About purpose move south."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
